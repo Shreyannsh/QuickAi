@@ -1,6 +1,15 @@
 .otp-screen {
   width: 100%;
   max-width: 400px;
+  margin: 0 16px; /* Add gaps from edges */
+}
+
+/* Mobile responsiveness for very small screens */
+@media (max-width: 425px) {
+  .otp-screen {
+    margin: 0 12px; /* Smaller gap for very small screens */
+    max-width: calc(100% - 24px); /* Ensure it doesn't exceed viewport */
+  }
 }
 
 .auth-container {
@@ -11,13 +20,21 @@
   backdrop-filter: blur(10px);
 }
 
+/* Responsive padding for mobile */
+@media (max-width: 425px) {
+  .auth-container {
+    padding: 32px 24px; /* Reduce padding on small screens */
+    border-radius: 12px; /* Slightly smaller border radius */
+  }
+}
+
 .auth-header {
   text-align: center;
   margin-bottom: 30px;
 }
 
 .app-title {
-  font-size: 2.5rem;
+  font-size: clamp(2rem, 5vw, 2.5rem); /* Responsive font size */
   font-weight: 700;
   color: #2d3748;
   margin-bottom: 8px;
@@ -29,7 +46,7 @@
 
 .auth-subtitle {
   color: #718096;
-  font-size: 1rem;
+  font-size: clamp(0.9rem, 2.5vw, 1rem); /* Responsive font size */
   line-height: 1.5;
 }
 
@@ -46,26 +63,70 @@
 
 .otp-inputs {
   display: flex;
-  gap: 12px;
+  gap: clamp(8px, 2vw, 12px); /* Responsive gap */
   justify-content: center;
+  max-width: 100%;
+  overflow: visible; /* Allow focus shadows to show */
+  padding: 0 4px; /* Add padding to prevent edge cutting */
 }
 
 .otp-input {
   width: 100%;
-  min-width: 34px;
-  height: 50px;
+  min-width: 40px; /* Increased minimum width */
+  max-width: 56px; /* Set maximum width for better proportion */
+  height: 56px; /* Increased height for better touch targets */
   border: 2px solid #e2e8f0;
   border-radius: 12px;
   text-align: center;
-  font-size: 1.2rem;
+  font-size: clamp(1.1rem, 3vw, 1.3rem); /* Responsive font size */
   font-weight: 600;
   outline: none;
   transition: all 0.2s ease;
 }
 
+/* Mobile specific adjustments */
+@media (max-width: 425px) {
+  .otp-input {
+    min-width: 32px; /* Reduced to fit better */
+    max-width: 42px; /* Reduced to prevent edge cutting */
+    height: 48px;
+  }
+  
+  .otp-inputs {
+    gap: clamp(6px, 1.5vw, 8px); /* Smaller gaps on very small screens */
+    padding: 0 2px; /* Reduced padding for more space */
+  }
+}
+
+/* Extra small screens (like iPhone SE) */
+@media (max-width: 375px) {
+  .otp-input {
+    min-width: 28px; /* Even smaller for very tight spaces */
+    max-width: 38px;
+    height: 44px;
+    font-size: 1.1rem; /* Slightly smaller font */
+  }
+  
+  .otp-inputs {
+    gap: 4px; /* Minimal gaps */
+    padding: 0 1px;
+  }
+  
+  .auth-container {
+    padding: 28px 20px; /* Reduce padding further */
+  }
+}
+
 .otp-input:focus {
   border-color: #667eea;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.15); /* Reduced shadow size */
+}
+
+/* Ensure focus shadows don't get cut on small screens */
+@media (max-width: 375px) {
+  .otp-input:focus {
+    box-shadow: 0 0 0 1px rgba(102, 126, 234, 0.2); /* Even smaller shadow */
+  }
 }
 
 .otp-input.filled {
@@ -75,7 +136,8 @@
 
 .verify-button {
   width: 100%;
-  min-height: 50px;
+  min-height: 52px; /* Slightly increased height */
+  font-size: clamp(0.95rem, 2.5vw, 1rem); /* Responsive font size */
 }
 
 .resend-section {
@@ -89,9 +151,17 @@
   font-weight: 600;
   cursor: pointer;
   text-decoration: underline;
+  font-size: clamp(0.9rem, 2.5vw, 1rem); /* Responsive font size */
+  padding: 8px 12px; /* Add some padding for better touch targets */
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.resend-button:hover {
+  background-color: rgba(102, 126, 234, 0.1);
 }
 
 .resend-timer {
   color: #718096;
-  font-size: 0.9rem;
+  font-size: clamp(0.85rem, 2vw, 0.9rem); /* Responsive font size */
 }

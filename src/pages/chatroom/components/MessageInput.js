@@ -30,7 +30,7 @@ const MessageInput = ({ onSend, disabled }) => {
         const originalDataUrl = await convertFileToDataURL(image);
         // Optimize image for storage
         imageDataUrl = await optimizeImageForStorage(originalDataUrl);
-        showToast.info('Image optimized for storage');
+        // Image optimization happens silently
       } catch (error) {
         showToast.error('Failed to process image');
         return;

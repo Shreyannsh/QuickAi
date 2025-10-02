@@ -36,7 +36,7 @@ const StorageWarning = () => {
       if (usagePercent > 80 && !showWarning) {
         setShowWarning(true);
         showToast.warning(
-          `Storage is ${usagePercent.toFixed(1)}% full. Consider deleting old messages.`
+          `Storage is ${usagePercent.toFixed(1)}% full. Consider deleting old chatrooms.`
         );
       } else if (usagePercent <= 80) {
         setShowWarning(false);
@@ -61,7 +61,7 @@ const StorageWarning = () => {
       
       localStorage.setItem('messages', JSON.stringify(messages));
       checkStorageUsage();
-      showToast.success('Cleared messages older than 7 days');
+      // Data cleared silently - visual feedback through storage indicator update
     } catch (error) {
       showToast.error('Failed to clear old data');
     }
