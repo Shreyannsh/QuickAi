@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   height: 100vh;
+  width: 100%;
   background: var(--background-color);
 }
 
@@ -14,19 +15,26 @@
   color: var(--text-secondary);
 }
 
-/* Tablet and above - 80% width with centered layout */
-@media (min-width: 768px) {
+/* Mobile responsiveness - Full width on mobile */
+@media (max-width: 767px) {
   .chatroom {
-    width: 80%;
-    max-width: 1200px;
-    margin: 0 auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh; /* Dynamic viewport height for mobile */
   }
 }
 
-/* Mobile responsiveness */
-@media (max-width: 767px) {
+/* Tablet and above - 80% width with centered layout */
+@media (min-width: 768px) {
   .chatroom {
-    height: 100vh;
-    height: 100dvh; /* Dynamic viewport height for mobile */
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
   }
 }

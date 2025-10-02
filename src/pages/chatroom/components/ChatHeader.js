@@ -8,7 +8,7 @@ const ChatHeader = ({ chatroom, onBack }) => {
     <div className="chat-header">
       <div className="chat-header-left">
         <Button variant="secondary" size="small" onClick={onBack}>
-          ← Back
+          Back
         </Button>
         <div className="chat-header-info">
           <h2>{chatroom.title}</h2>
