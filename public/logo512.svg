@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="86" fill="#3182ce"/>
+  <!-- Chat bubble -->
+  <rect x="64" y="128" width="320" height="192" rx="64" fill="white"/>
+  <!-- Chat bubble tail -->
+  <path d="M160 320 L224 384 L288 320" fill="white"/>
+  <!-- AI brain/circuit pattern -->
+  <circle cx="150" cy="192" r="16" fill="#3182ce"/>
+  <circle cx="256" cy="192" r="16" fill="#3182ce"/>
+  <circle cx="362" cy="192" r="16" fill="#3182ce"/>
+  <!-- Connection lines -->
+  <line x1="166" y1="192" x2="240" y2="192" stroke="#3182ce" stroke-width="10"/>
+  <line x1="272" y1="192" x2="346" y2="192" stroke="#3182ce" stroke-width="10"/>
+  <!-- AI dots pattern -->
+  <circle cx="202" cy="256" r="10" fill="#3182ce"/>
+  <circle cx="310" cy="256" r="10" fill="#3182ce"/>
+  <line x1="212" y1="256" x2="300" y2="256" stroke="#3182ce" stroke-width="8"/>
+  <!-- Additional AI elements -->
+  <circle cx="128" cy="224" r="6" fill="#3182ce"/>
+  <circle cx="384" cy="224" r="6" fill="#3182ce"/>
+  <line x1="134" y1="224" x2="144" y2="204" stroke="#3182ce" stroke-width="4"/>
+  <line x1="378" y1="224" x2="368" y2="204" stroke="#3182ce" stroke-width="4"/>
+</svg>

@@ -1,0 +1,32 @@
+.chatroom {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--background-color);
+}
+
+.chatroom-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+/* Tablet and above - 80% width with centered layout */
+@media (min-width: 768px) {
+  .chatroom {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 767px) {
+  .chatroom {
+    height: 100vh;
+    height: 100dvh; /* Dynamic viewport height for mobile */
+  }
+}

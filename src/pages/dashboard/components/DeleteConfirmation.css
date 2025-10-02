@@ -1,0 +1,45 @@
+.delete-confirmation {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.delete-icon {
+  font-size: 4rem;
+  text-align: center;
+}
+
+.delete-content {
+  text-align: center;
+}
+
+.delete-content h3 {
+  font-size: 1.3rem;
+  color: #2d3748;
+  margin: 0 0 12px 0;
+}
+
+.delete-content p {
+  color: #718096;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.delete-content strong {
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.delete-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.delete-confirm-button {
+  background: linear-gradient(135deg, #fc8181 0%, #f56565 100%) !important;
+}
+
+.delete-confirm-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%) !important;
+}
