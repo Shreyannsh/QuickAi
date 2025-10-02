@@ -3,7 +3,7 @@
 🚀 **A fully functional, responsive React chat application with OTP authentication, AI responses, and modern UX features.**
 
 ## 🌟 Live Demo
-*Deploy this app to Vercel/Netlify and add your live URL here*
+https://quick-ai-two-fawn.vercel.app/
 
 ---
 
